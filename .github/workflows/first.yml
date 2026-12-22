@@ -30,6 +30,7 @@ jobs:
 
 
   build-job:
+    needs: lint-job
     runs-on: ubuntu-latest
 
     steps:
