@@ -1,13 +1,23 @@
-import './App.css'
+
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Menu from "./components/Menu";
+import Footer from "./components/Footer";
+import "./App.css";
 
 function App() {
-
   return (
     <>
-      <h1>code step by step</h1>
-      <h2>react gihub action</h2>
+      <Navbar />
+
+      <main>
+        <Hero />
+        <Menu />
+      </main>
+
+      <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
